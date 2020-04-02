@@ -57,3 +57,25 @@
 
 ### Image As-Is Subprocess Shipping
 
+## To-Be process model
+
+`Based on the scenarios from the pilot online store, the following conclusions have been made to optimise and digitalise processes that were previously manual.`
+
+### 2.1	Description 
+
+`In the To-be process, all processes will be automated right from receiving order, processing orders and shipping. The ability to automate processes will also allow us to capture and track information relevant to optimising the process. Various platforms and APIs will also be integrated to departments such as the warehouse, ERP system, CRM systems, and other key partners such as the logistics providers. From a broader perspective, there are three main processes, order, processing orders and shipping with each process having several sub-processes.`
+
+### Top Level to be diagram
+
+......
+
+
+`The top-level model presents a scenario in which 
+•	Order is received into the system. This will include the customer information, payment details and transaction IDs which are all entered automatically into the software. The customer will receive an automatically generated order confirmation upon sending their order.
+•	Order is forwarded to the warehouse for further processing. An automatic order processed notification is generated and sent to the customer.`
+
+### 2.2.2	To-be Sub-process Receiving orders
+
+`The top-level model presents a scenario in which` 
+`•	Order is received into the system. This will include the customer information, payment details and transaction IDs which are all entered automatically into the software. The customer will receive an automatically generated order confirmation upon sending their order.
+•	Order is forwarded to the warehouse for further processing. An automatic order processed notification is generated and sent to the customer.`
