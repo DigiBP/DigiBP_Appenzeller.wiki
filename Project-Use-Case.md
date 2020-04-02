@@ -13,3 +13,47 @@
 **## 1.3.2	As-Is High-Level Process**
 
 `Figure 1.1 gives an overview of the overall business process at the top level, indicating where subprocesses occur during each step of the business process. These subprocesses will be outlined in more detail in this chapter.`
+
+
+
+*Image* Image of AS-IS High level
+
+
+
+`At the moment the eCommerce process is taking place in a different system and is based on a separate database than the rest of the business processes. This means employees need to log in and out between the systems in order to process eCommerce orders which is time-consuming and error-prone making it an inefficient process, including manual tasks.` 
+
+## 1.3.3	As-Is Subprocess Receive Orders
+
+`When an order is received in the online store the order details need to be extracted from the eCommerce system and added into the business software. The individual steps for this process are the following which are also mapped in figure 1.2.`
+
+`1.	Order details are manually extracted from the eCommerce system. The data includes customer information, product ID & description, payment details and transaction ID.
+2.	An employee manually checks the data of the online order matches the business rules e.g. full address, contact details, products ordered, etc.
+3.	Order and customer details are manually entered into the business software.
+4.	An order confirmation email is manually sent to the customer. 
+5.	If there is an issue with the order or customer details an employee will need to contact the customer to resolve the issue.
+6.	If an issue cannot be resolved the employee may have to manually cancel the order
+7.	If everything is fine with the order & customer details, it is passed on to the warehouse.`
+
+
+### *Image AS- Subprocess*
+
+`Once an order has been checked and processed in the business software, it is passed onto the warehouse for processing. Here, employees will have to manually check the order against the picking list business rules (stock availability, item location etc.) and create and print a picking list.`
+
+`1.	The warehouse receives the information that an order needs to be processed from an employee from the order processing department.
+2.	A warehouse staff member manually checks the order against the picking list criteria e.g. stock availability, item location etc.
+3.	A staff member creates and prints the picking list
+4.	If products are in stock and available, the order is picked and packed
+5.	If not, all items are in stock and available a partial delivery needs to be made and all available items picked & packed. The missing items need to be noted in the system and sent in another delivery once available and back in stock.
+6.	The order is now ready to be passed on to fulfilment.`
+
+
+## 1.3.5	As-Is Subprocess Shipping
+
+`1.	A staff member from the fulfilment team needs to enter data such as package weight, size and destination into the courier provider system
+2.	Shipping labels and delivery notes are manually printed
+3.	An employee updates the business software with the tracking numbers
+4.	The order is handed over to the courier for fulfilment
+5.	The customer shipping confirmation email needs to be manually triggered by an employee.`
+
+### Image As-Is Subprocess Shipping
+
