@@ -124,3 +124,14 @@ Image......
 •	Low stock notifications (email/SMS)`
 
 
+### 2.2.4	To-be Sub-process Shipping Products
+
+`By this stage, the product has been picked up and is ready to be placed with a courier company for fulfilment.`
+
+Image ---- 
+
+`Under this process the following tasks are done automatically:` 
+`•	Package data, such as weight, size and destination, is entered into the shipping-provider’s system
+•	Shipping labels and delivery notes are automatically printed
+•	Shipping confirmation notification sent to customer
+•	Business software updated with tracking numbers`
