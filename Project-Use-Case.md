@@ -134,4 +134,5 @@ Image ----
 `•	Package data, such as weight, size and destination, is entered into the shipping-provider’s system
 •	Shipping labels and delivery notes are automatically printed
 •	Shipping confirmation notification sent to customer
-•	Business software updated with tracking numbers`
+•	Business software updated with tracking numbers
+•	Proof of delivery synchronised with your business software`
