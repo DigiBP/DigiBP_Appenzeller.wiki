@@ -74,8 +74,53 @@
 •	Order is received into the system. This will include the customer information, payment details and transaction IDs which are all entered automatically into the software. The customer will receive an automatically generated order confirmation upon sending their order.
 •	Order is forwarded to the warehouse for further processing. An automatic order processed notification is generated and sent to the customer.`
 
-### 2.2.2	To-be Sub-process Receiving orders
+### **2.2.2	To-be Sub-process Receiving orders**
 
-`The top-level model presents a scenario in which` 
+`This process allows us to synchronise orders from the online store system and automatically placing them into the software (ERP/CRM etc.). If required, orders can be pulled on a timed or scheduled basis e.g. every 15 minutes:` 
 `•	Order is received into the system. This will include the customer information, payment details and transaction IDs which are all entered automatically into the software. The customer will receive an automatically generated order confirmation upon sending their order.
 •	Order is forwarded to the warehouse for further processing. An automatic order processed notification is generated and sent to the customer.`
+
+
+
+Image......
+
+
+`•	Sales order received from the online system including customer information, description and ID of product ordered, payment details and transaction ID
+•	Sales order data is automatically checked for a correlation with the business rules e.g. full address, invalid characters etc.
+•	Order and customer details are then automatically placed into the software
+•	An email is then automatically sent to the customer confirming their order placement
+•	If relevant information is missing the customer may need to be contacted to resolve the issue
+•	If the issue can’t be resolved an order cancellation notification is issued
+•	Any customer contact details obtained are automatically entered into the database for re-marketing purposes
+•	Order is then passed to the warehouse for processing`
+
+`Within this process, there are some other elements that included to make the process smooth. These include:
+•	Automating payment reconciliation processes
+•	Automate sales report creation and distribution via email
+•	Integrate email marketing software for re-marketing to the customer
+•	Synchronization of orders taken by telephone/offline methods to your eCommerce system`
+
+
+### **2.2.3	To-be Sub-process Processing Orders in the Warehouse**
+
+`Using smart POS systems, we will integrate the existing warehouse system to process orders for the online store. This will allow us to have a greater overview of the stock so that we can fulfil customer orders. Therefore, under this subprocess, an order integrity process is conducted, and the sales order is automatically passed on to the warehouse for processing.`
+
+
+... Image to be process warehouse.....
+
+`In the process: 
+•	The warehouse receives notification of an order to be processed
+•	Order is automatically checked against pick list criteria e.g. stock availability, item location in warehouse etc.
+•	The picklist is automatically created and printed
+•	Depending on your business rules, if multiple items are included in the sales order, and not all products are in stock, orders can be part shipped as they become available. In this instance a notification will be automatically sent to the customer
+•	If products are in stock and available, the order is picked and packed• Order is now ready for the shipping process.`
+
+`To make this subprocess efficient, we have added intelligent systems to automate the 
+•	stock level with enabled notifications
+•	creation and distribution of purchase order requisitions when an order depletes stock levels below agreed thresholds, 
+•	creation and distribution of stock reports
+•	Stock receipt notifications (email/SMS)
+•	Inventory re-order point notifications (email/SMS)
+•	Low stock notifications (email/SMS)`
+
+
