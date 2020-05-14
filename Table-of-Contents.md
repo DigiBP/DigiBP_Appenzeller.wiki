@@ -19,4 +19,4 @@
 1. 2.3	DMN model	14
 1. 2.4	The e-recycling process	15
 1. 3.	Discussion	17
-1. 4.	Conclusion	18 `
+1. 4.	Conclusion	18`
