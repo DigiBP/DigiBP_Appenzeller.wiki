@@ -14,8 +14,9 @@
 
 `Figure 1.1 gives an overview of the overall business process at the top level, indicating where subprocesses occur during each step of the business process. These subprocesses will be outlined in more detail in this chapter.`
 
-*Image* Image of AS-IS High level
+### Image of AS-IS High level ###
 
+![As-Is High-level process!](/Users/Ritah/desktop/AS-IS Process receive Order.png "AS-IS process receive Order")
 
 `At the moment, the eCommerce process is taking place in a different system and is based on a separate database than the rest of the business processes. This means employees need to log in and out between the systems in order to process eCommerce orders which is time-consuming and error-prone making it an inefficient process, including manual tasks.` 
 
