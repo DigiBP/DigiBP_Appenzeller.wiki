@@ -20,7 +20,7 @@
 
 ## 1.3.3 As-Is Subprocess Receive Orders
 
-![As-Is Process Receive Orders](https://drive.google.com/file/d/1E5DnFScSu6EO6D5prKNdVOFRN3DLPUrc/view?usp=sharing)
+![As-Is Process Receive Orders](https://drive.google.com/file/d/1E5DnFScSu6EO6D5prKNdVOFRN3DLPUrc/view)
 
 `When an order is received in the online store the order details need to be extracted from the eCommerce system and added into the business software. The individual steps for this process are the following, also mapped in figure 1.2.`
 
