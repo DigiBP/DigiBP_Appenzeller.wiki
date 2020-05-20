@@ -16,11 +16,11 @@
 
 ### Image of AS-IS High level ###
 
-![As-Is High-level process!](/Users/Ritah/desktop/AS-IS Process receive Order.png "AS-IS process receive Order")
-
 `At the moment, the eCommerce process is taking place in a different system and is based on a separate database than the rest of the business processes. This means employees need to log in and out between the systems in order to process eCommerce orders which is time-consuming and error-prone making it an inefficient process, including manual tasks.` 
 
 ## 1.3.3 As-Is Subprocess Receive Orders
+
+![AS-IS Process Receive Order](https://am3pap006files.storage.live.com/y4poAjZ0X7AfRXPMm3RTTqEG5Khs3gshdRR_G0_ptfwNhPAdz3pxmouRaaENulyJRp7qh7yKhYib_QIHXkO4BFqXfjgdMTA0qBW-lcuvekPcu2ZKtHmL_6puSmuqA7GmztZGZOg1aaGCvgXmGcAv27LmesFY-EKzN4jEu_Cbv6OHDLsVZuCiXXQ_LcbDUjso_mnHLL0wPD6CUSBYhsQL8Yhr9F4kcSw13uiekQ3Sb715ro/AS-IS%20process%20Receive%20Order.png?psid=1&width=1998&height=1004)
 
 `When an order is received in the online store the order details need to be extracted from the eCommerce system and added into the business software. The individual steps for this process are the following, also mapped in figure 1.2.`
 
