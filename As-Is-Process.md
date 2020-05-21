@@ -1,4 +1,5 @@
 # As-Is Process Description
+
 ## 1.3.2 As-Is Top-Level Process
 
 The top.level od the As-Is model gives an overview of the overall business process. At the top-level, there are three main processes; receive order, process order in warehouse and ship order. Each process has a subprocess that will be outlined in this chapter.
@@ -23,6 +24,8 @@ When an order is received in the online store, the order details need to be extr
 <ol>
 
 
+## 1.3.4 As-Is subprocess Warehouse
+
 ![As-Is subprocess Warehouse](https://lh3.googleusercontent.com/zuELD4Udod2z1k5hA_9M0BTaATBt5rghWWn1TpIX_Wk9Xr_g9vkICsxekZI0rtgIla5LM1hWJ16sUSj54eUEb_NYXaKo1ZPkgOmo9Am3SiY1V4JKUH9grp5UVPdsz5X9lFOXA5rr8qDfXWVDrds-Ml_jcEMpuZD5GouUtXMEF_AUvoQ2Lzh0rGaN7Gc1IM4cpoO6PgPcf28BJ3mbG-CSqOKA3hjfLAyTjHYrWFoOBmWINqRgJwVuw8bOYPSDLGx8uygBtOPWrLIa6IeHrr-ap-OGH9swyZ7mjeBVSMjCpaUAgaCy8w3m1-S5ooHOsqqkmNNZ-WdL_VFCer-3Vc8d8qCmoyCyf_JQbVDu6LdznSE04oxM0NHr5QANywtALrSBiMxfMcMHF5LI8sRKFHhVKpjIqSocHg88dKVXvUkZ4Eih2CCEZG7_z63GQdRvchekDP0MdmUGpXqsZVoPhpJvx01KGjYtHnzaJ0VLVrRcFHDxh458zYHpSi0To4bS4GFDFGJBzcmbJHVBGqWZnblYqm3oqunvbvGF7VfsiC7ElHZzs8d40-JPUpNVkc-FCJh_cuRv22EnlknDYiK4Hw2Iq38M168moimP2UcyPT1SkA-BAuzRvP2VQ8YAho4BzBaHA1ZjmeojDSAcnt_gyeZSRIj3z_2o_t_QFpGE-0zCynIxLDmiXAXKzsbn3iDleA=w2216-h984-no?authuser=0)
 
 Once an order has been checked and processed in the business software, it is passed onto the warehouse for processing. Here, employees will have to manually check the order against the picking list, business rules (stock availability, item location, etc.) and create and print a picking list.
@@ -37,6 +40,7 @@ Once an order has been checked and processed in the business software, it is pas
 </ol>
 
 ## 1.3.5 As-Is Subprocess Shipping
+
 <ol>
 <li>Staff member from the fulfilment team needs to enter data such as package weight, size and destination into the courier provider system</li>
 <li>Shipping labels and delivery notes are manually printed</li>
