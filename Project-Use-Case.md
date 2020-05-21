@@ -19,8 +19,7 @@
 `At the moment, the eCommerce process is taking place in a different system and is based on a separate database than the rest of the business processes. This means employees need to log in and out between the systems in order to process eCommerce orders which is time-consuming and error-prone making it an inefficient process, including manual tasks.` 
 
 ## 1.3.3 As-Is Subprocess Receive Orders
-
-![As-Is Process Receive Orders](https://drive.google.com/file/d/1E5DnFScSu6EO6D5prKNdVOFRN3DLPUrc/view)
+![As-is process receive order](https://lh3.googleusercontent.com/hVTf9gZdn4DUoH06HVGL9QM6Df6NqV_FvO0OAwl8eNPzIS_7d8hhND-JpVWSa186vStIld6-XV1c6Y1CcpPpmjJDZsx_Fl1jzvdHLSmKlhVdb6FyZYaP3F1kSPy_ycCspX-YL6pZU-mnsgcSbpOtT9XCEiIpYtA9gyBCLAynQtLGLlZs7PegFs83eUmvHjN4ERoSTInOf1xfKT8hao-rU1wyd2Tzi2aK-s7PiuF66OtX9u05LEyPWKqbBFiWLKnUaEZQ9eWHczP-NPIKCq4_ascmyUPOwAVYQIXFx_lR2bFsQRtw03CUAr4lJr0ganID5ZgPkb1PvNBajO2cbD2Jzbbiw_3Rnzc0JKMVG1iOPbbVPlqLqT6VHzFCxC6Gk60UZRQh1QjGjSqdjSZeagnld6xwGNj0kyzDRv2epBZaTMdKcvLNaoSktPw-lsMEzsQPn5TrV8qqydSAsx_TqTpCd0jq6y7wL6oX4Ijf9rvwMV_TeNL33DAgN69KGsOHi5qvJ9Amsj4Tue4tpDtYcEu0VibqX7CspJ6TZiJw4NOf0RZTGzP8qdrqiQx8OiJpn_B7ViQwgxAkILePyZ-V7VShmqLyOgnx-rAIH2i6FEl1IOoYBa8TiafF46JpUMHTwSpHvj9qXtlJUb97sld75BQXNGsSDMOg19Tv9XWSLhvsc6dBrQL_Zi2cV1l7RCnNaA=w1998-h1004-no?authuser=0)
 
 `When an order is received in the online store the order details need to be extracted from the eCommerce system and added into the business software. The individual steps for this process are the following, also mapped in figure 1.2.`
 
@@ -33,9 +32,9 @@
 <li>If everything is fine with the order & customer details, it is passed on to the warehouse.
 <ol>
 
-### *Image AS- Subprocess*
+![As-Is subprocess Warehouse](https://lh3.googleusercontent.com/zuELD4Udod2z1k5hA_9M0BTaATBt5rghWWn1TpIX_Wk9Xr_g9vkICsxekZI0rtgIla5LM1hWJ16sUSj54eUEb_NYXaKo1ZPkgOmo9Am3SiY1V4JKUH9grp5UVPdsz5X9lFOXA5rr8qDfXWVDrds-Ml_jcEMpuZD5GouUtXMEF_AUvoQ2Lzh0rGaN7Gc1IM4cpoO6PgPcf28BJ3mbG-CSqOKA3hjfLAyTjHYrWFoOBmWINqRgJwVuw8bOYPSDLGx8uygBtOPWrLIa6IeHrr-ap-OGH9swyZ7mjeBVSMjCpaUAgaCy8w3m1-S5ooHOsqqkmNNZ-WdL_VFCer-3Vc8d8qCmoyCyf_JQbVDu6LdznSE04oxM0NHr5QANywtALrSBiMxfMcMHF5LI8sRKFHhVKpjIqSocHg88dKVXvUkZ4Eih2CCEZG7_z63GQdRvchekDP0MdmUGpXqsZVoPhpJvx01KGjYtHnzaJ0VLVrRcFHDxh458zYHpSi0To4bS4GFDFGJBzcmbJHVBGqWZnblYqm3oqunvbvGF7VfsiC7ElHZzs8d40-JPUpNVkc-FCJh_cuRv22EnlknDYiK4Hw2Iq38M168moimP2UcyPT1SkA-BAuzRvP2VQ8YAho4BzBaHA1ZjmeojDSAcnt_gyeZSRIj3z_2o_t_QFpGE-0zCynIxLDmiXAXKzsbn3iDleA=w2216-h984-no?authuser=0)
 
-`Once an order has been checked and processed in the business software, it is passed onto the warehouse for processing. Here, employees will have to manually check the order against the picking list business rules (stock availability, item location etc.) and create and print a picking list.`
+`Once an order has been checked and processed in the business software, it is passed onto the warehouse for processing. Here, employees will have to manually check the order against the picking list, business rules (stock availability, item location etc.) and create and print a picking list.`
 
 <ol>
 <li>The warehouse receives the information that an order needs to be processed from an employee from the order processing department.</li>
@@ -56,7 +55,8 @@
 <li>The customer shipping confirmation email needs to be manually triggered by an employee.</li>
 </ol>
 
-### Image As-Is Subprocess Shipping
+
+![As-Is subprocess shipping](https://lh3.googleusercontent.com/EEM8nWK4EKoBiaMz6hgrq1Cc0wUSPYp7XgJQsDeqXi2-6aIJafww9k-32DGzM6J9tQ4hG3nZhHR9gp-yH2PLCwseOB_eUHz9cbwp-OUzcoWL4Jw42TYZhe5S1ygNsc6xRWcSZi_wqLwBD6vB0xY3GVAR3np6r0xJ83m894RsZk7RYf6UzNMWBJ9lE1Igq9ekNEWjkApz_dOueNlWK2lRKaaHRSzmLAnUS8YGo4i8RkI6eEvH_hAY33jlzt-foNkOGdzEUqXU87A29YPsPkm4b-K_2KWLLvCb9ThCPrHoFG4OvT4tVcYXbaSnNhNuetIjcINWH7S1OegZFFDYx9mTiIpPWmkppWMxfYW9GisTTDtxLscyEqwxGfCMu45LxMnFZCplrmJ0aFPcnfxgneNevNP8giwrCwygKWdLrolm0QXqfcXr5fOutl92TGfH5Mn4yQ0WBF0t59H-MznsvDimMUiJEvaGd3fTTL_r7-RsRhMY6qobXgY6aJ8pNHrBPH8eS3lKKbAZVaimfVkbvRXXvQttR36MB3mmkc0mme6Dl6Dqefp86wXryPnC2HdY6TtPDKx7snzcSxUHkM0-1jU-gnh1rG082hZixKf0q-BH2TINNPpk3ici0BXIyPdnqRHDxbE6VH2EKYdseM1IC1rMnXSauOps8mZgy28mhTGxt4rFE-Ar_Dp0yepiPnJgGg=w1788-h1284-no?authuser=0)
 
 ## To-Be process model
 
