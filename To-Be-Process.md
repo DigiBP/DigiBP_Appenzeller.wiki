@@ -16,6 +16,22 @@ The top-level model presents a scenario in which
 ### 2.2.2To-be Sub-process Receiving orders
 
 This process allows us to synchronise orders from the online store system and automatically placing them into the software (ERP/CRM etc.). If required, orders can be pulled on a timed or scheduled basis e.g. every 15 minutes:` 
+
+![To-be Receive Order](https://lh3.googleusercontent.com/mXkQPiF5Wr0jZYg3ifqbtq2A0Bep_8X5HNWRZ38bS_9OGQD8wwUgB3sSFon9zJNa8mxNAixDSx6PVUqjdCElfFjUiqwTJcMb_tvdLeOcRlVMC2IMiITMkXqTvy66QsqwIjGfuGGlaAmD320j9QMJaernCZvfhRJQj-BL0tjHxQIkRX6tJsbVDi0lK5-eaXqbweeR_F8jq3ILpN5yHIZpcSN2cyi-6aqubb37ZrgGB-rgJTNrzVhEX8GDrryImO_ydpkR3BxX00M1hncLblOaFaBXsL7jN4aQJ4VhvLHY12mzJrrNZQBr1F0tdcg5mEt-FlPo3OoJErvhBK3Eh_lD3N2SJU7eCnGfF5_rKLrVYKS6YEjN7ytSZVU-fFnkDWKGk884VBdF0YO9TYWdPsjcF6ldZkbvyKGmW9BZ_Q4fcBZF8SDSsi5AmVxBYDqpU1NuumF0QMOLNxgrKQiIlFXZAdzqgsgZl1iP52WHZof62-Yb4PFC8yHvCI-qxkQ7RmnHOWAYLBb3KieJbg26eJr0nUyqQu6om7Pwo44tK-ttjgC8xgy5hLpGKda3XF0C1tj7c3I86lOnr5EvXf_f6s_lTxbPT-Rysj4pCaqPeNjfvtzh5sTOvmZ0sRdIzlkke4UUQ22sscItQGO1P7O0h8RmxLr20K-qRabDuspKvoxlCpjiN84bH8QuBysMW6GBVw=w2134-h694-no?authuser=0)
+
+
+Check integrity - calls the data bank 
+
+![Check Integrity](https://lh3.googleusercontent.com/ZIlLxN6fqHY0azi8up7r8f8HjMCFPGPRe_-SvJ1s35pfZ9LC4777N347uRRi0YSi69TMOVfrOJHTHW7kLbtg9VJTMqErFD69HDqz_KDTZVNwxNaCZ-aQZQv9AxM81KBIe45iom32EJnpyOTha96sVJWhWUaEFwVUkn8kdcmGUvGTjXRXH2-R7Gvjdo-arisnGtcNLJziqMa4QKvtCHtsPb6ByKx8Lrg4BHm8wneQoQKodhbd3dHTZFysAR8qUrOnIh0Yi5mFVGfyV1TLdlrnVQryK1UDnS4Gd7_yTKIvru_tQUmtt4pCvDxn91E4RoPIsZhgmeBKLp-Uszh49Kj7hNWvixN8rn5npp40sdoVNiKrwd5RaDE-zznHQmwIG56VkmR64fxBxbQth_mfRvfljN77SlINsbc1fVXa2VzekGqJ5pmA60vTD74rx7QBaT3__jJvTEqD6474xqxVrKQEgGODoDZtQE_7EJmwK7mOSDY6PH4_OSRJE68ErpULpUC205ozmwIKNIFnjndvSW_7VSzKuoqawV-vg9bsU5GtDShH2RjjZJN9rXc0XZFy76MbHzw9oDK7r8Q11yxY9lrQ2q0crbLg-paMV0DezlPjELtf-rZnXkaMYGKzaDGMEeYNta6-4cRLv2NAGlk4jFvh4zYVUjUdElt-6siyrGtkeR5qsPqCv8ncO6PdSkJhvQ=w3324-h904-no?authuser=0) 
+
+gateway -
+
+
+enter order information - service task 
+
+
+
+
 <ul>
 <li>Order is received into the system. This includes the customer information, payment details and transaction IDs which are all entered automatically into the software. The customer will receive an automatically generated order confirmation upon sending their order.
 <li>Order is forwarded to the warehouse for further processing. An automatic order processed notification is generated and sent to the customer.</li>
