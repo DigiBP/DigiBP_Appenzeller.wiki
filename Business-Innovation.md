@@ -1,0 +1,3 @@
+# E-Recycling 
+
+Recycling has become a vital aspect in the electronics market due to the drastic impact of electronic waste on the environment, society and economy. While it is easier for offline stores to receive electronic waste, online stores are still lagging behind in ensuring that their electronics are collected from their customers for recycling or upclycing. Therefore, as a responsible company seeking to create a sustainable environment, VJR Solutions has designed an efficient process for customers and non-customers to return their defect electronics to our online store in a simple way, and at the same be rewarded to contributig to a sustainable environment.
