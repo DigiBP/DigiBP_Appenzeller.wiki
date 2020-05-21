@@ -1,8 +1,8 @@
-# **Digitalisation of Business processes **
+# Digitalisation of Business processes
 
-`Student Project 2020`
+Student Project 2020
 
-`Authors: Vivienne Estoppey, Ritah Ayebare Nyakato & Joël Geisser`
+Authors: Vivienne Estoppey, Ritah Ayebare Nyakato & Joël Geisser`
 
-`Lectors: Prof. Martin Andreas`
+Lecturers: Prof. Martin Andreas
  
