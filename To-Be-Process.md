@@ -2,10 +2,7 @@
 
 Based on the scenarios from the pilot online store, VRJ Solutions has decided to optimise the processes and to digitalise processes that were previously manual. In the To-be process, all processes will be automated right from receiving orders, processing orders and shipping. The ability to automate processes will also allow us to capture and track information relevant to optimising the process. Various platforms and APIs will also be integrated to departments such as the warehouse, ERP system, CRM systems, and other key partners such as the logistics providers. From a broader perspective, there are three main processes, order, processing orders and shipping with each process having several sub-processes.
 
-### Top Level to-be diagram
-
-......
-
+![To-Be overall process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/BPM_Overall%20Process.png?raw=true)
 
 The top-level model presents a scenario in which 
 <ul>
