@@ -8,7 +8,7 @@ The main objective of developing the e-recycling process is, on one hand, to pro
 
 The e-recycling process begins with the e-recycling request is received whereby the customer will have provided all information about the product they are returning. The provided information will be evaluated bases on the predefined conditions saved in the databank to determine the condition such as level of damage, requires dismantling or can be repaired, age of the product, size of the submitted product and the postal code.
 
-![E-Recycling Process](https://lh3.googleusercontent.com/wCMngR4Uu56wEs2F-5-haEcr6B-nzMm77qMklvV7vDX5V3tkW746yI7fiwXZDQa79cRur1sRBKxQs6Q1wMcwvFYcJ47eJekQQObHcQE-XLPYx2uXuG0DmdG7-WnElRXVNU_6WQrSdbHgS3gjsbwbzWqOTho9m7Z49KSVe4SWFnqNrbzIPQ9_R7pIQIcMAwekIaamdvY95py8_zC9_taZE1jMoJumugg7apPy9S1dwON9hSLAPFettB2xUkp6I4D6PcgdKB8aAYB_D3havXHuWSmlI805Bdd5EFv-i563NeEm2M4RIfyt3vLGOabfjMdnyxa_q228Qr7-eZWW7vmCheEjxJXV1xdvo-gnZ2LKTtdUxwCPwW0y_fQ8jdLZJ-m8Eq66gmheoW0_hNNe7aCXgzu8amxRB1AJ55flg64twEH9yLtM2oZrvFXi9yVjWfi87Emqc_9WWgjT0hnvJzlZkvOiJBeA_edSX034UgG2NXQ2JIfkb4UHt9p0DXr_Wh9mZ2MVT_WG4qW3Be1KiwFCqJEy-LTZfwiunA9pGY6VE0XNyKhou64SjvdmRDcwbU4JTnONx0BcA1GLd3YeudRamt4e7PbO8quZCodGHU1J5qjUDx0BA3T8zReIVJSA775hdEbDuI3ftocTvj7MYaUPoefGWxVwy7HVBlgdPD45Rx6hC_Fs00YetiXq38JycA=w2050-h676-no?authuser=0)
+![eRecycling Process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/eRecycling_process.png?raw=true)
 
 The condition of the product will be determined. The next process is determined to return option which is an automated task to provide further information that will influence the decision whether the product must be picked up.  
  
