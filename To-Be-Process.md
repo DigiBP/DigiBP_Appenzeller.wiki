@@ -14,9 +14,7 @@ The top-level model presents a scenario in which
 
 This process allows us to synchronise orders from the online store system and automatically placing them into the software (ERP/CRM etc.). If required, orders can be pulled on a timed or scheduled basis e.g. every 15 minutes:` 
 
-![Receive Orders](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/Receive_Order.png?
-
-![Receive Order Process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/VRJ_Order_Process.png?raw=true)
+![Receive Orders](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/ReceiveOrders.png?raw=true)
 
 
 Check integrity - calls the data bank 
