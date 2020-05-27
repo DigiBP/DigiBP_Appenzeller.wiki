@@ -14,6 +14,8 @@ The top-level model presents a scenario in which
 
 This process allows us to synchronise orders from the online store system and automatically placing them into the software (ERP/CRM etc.). If required, orders can be pulled on a timed or scheduled basis e.g. every 15 minutes:` 
 
+![Receive Orders](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/Receive_Order.png?
+
 ![Receive Order Process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/VRJ_Order_Process.png?raw=true)
 
 
@@ -52,6 +54,7 @@ Within this process, some other elements are included to make the process smooth
 `Using smart POS systems, we will integrate the existing warehouse system to process orders for the online store. This will allow us to have a greater overview of the stock so that we can fulfil customer orders. Under this subprocess, an order integrity process is conducted, and the sales order is automatically passed on to the warehouse for processing.`
 
 ![Fulfilment Process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/Fulfilment_Process.png?raw=true)
+
 
 
 In the process: 
