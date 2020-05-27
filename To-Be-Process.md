@@ -51,8 +51,8 @@ Within this process, some other elements are included to make the process smooth
 
 `Using smart POS systems, we will integrate the existing warehouse system to process orders for the online store. This will allow us to have a greater overview of the stock so that we can fulfil customer orders. Under this subprocess, an order integrity process is conducted, and the sales order is automatically passed on to the warehouse for processing.`
 
+![Fulfilment Process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/Fulfilment_Process.png?raw=true)
 
-... Image to be process warehouse.....
 
 In the process: 
 <li>The warehouse receives a notification of an order to be processed</li>
