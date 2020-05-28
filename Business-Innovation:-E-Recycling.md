@@ -12,7 +12,13 @@ The e-recycling process begins with the e-recycling request is received whereby 
 
 The condition of the product will be determined. The next process is determined to return option which is an automated task to provide further information that will influence the decision whether the product must be picked up.  
  
-If the product can be picked up (eligibility is approved), the schedule for possible pick up days are displayed. This is an automated process which is efficient enough to allocate dates according to how busy the calendar. A notification is sent to the recycling department and available personnel confirm the appointment. The next step is to pick up the product from the customer and dropping it off at the store which are both manual tasks. Finally, the personnel that collected the products confirms receipt of items in the company. This is a user task.  
+If the product can be picked up (eligibility is approved), the schedule for possible pick up days are displayed. This is an automated process which is efficient enough to allocate dates according to how busy the calendar. A notification is sent to the recycling department and available personnel confirm the appointment. The next step is to pick up the product from the customer and dropping it off at the store, these are both manual tasks. Finally, the personnel that collected the products confirms receipt of items in the company. This is a user task.  
 If the product is not eligible for pick-up, the next drop off station option is suggested automatically, if the drop off stations agree to take the product. If not, the process will end and a failure message is sent to the customer. 
  
+
+![Business rule e-recycling](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/eRecycling%20Business%20Rule.png?raw=true)
+
+
+![DMN Postcode checker](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/Postcode_Checker.png?raw=true)
+
 If the product can be dropped up and the drop off stations are willing to take up the products, instructions are sent to the drop of station automatically. A manual task is conducted when the products are dropped off to the collecting station. A voucher is generated to reward customers that return products as a reward and empowerment. 
