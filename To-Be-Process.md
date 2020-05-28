@@ -1,6 +1,6 @@
 ## To-Be process
 
-Based on the scenarios from the pilot online store, VRJ Solutions has decided to optimise the processes and to digitalise processes that were previously manual. In the To-be process, all processes will be automated right from receiving orders, processing orders and shipping. The ability to automate processes will also allow us to capture and track information relevant to optimising the process. Various platforms and APIs will also be integrated to departments such as the warehouse, ERP system, CRM systems, and other key partners such as the logistics providers. From a broader perspective, there are three main processes, order, processing orders and shipping with each process having several sub-processes.
+Based on the scenarios from the pilot online store, VRJ Solutions has decided to optimise the processes and to digitalise previously manual processes. In the To-be process, all processes will be automated right from receiving orders, processing orders and shipping. The ability to automate processes will also allow us to capture and track information relevant to optimising the process. Various platforms and APIs will also be integrated into departments such as the warehouse, ERP system, CRM systems, and other key partners such as the logistics providers. From a broader perspective, there are three main processes, order, processing orders and shipping with each process having several sub-processes.
 
 ![To-Be overall process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/BPM_Overall%20Process.png?raw=true)
 
@@ -12,7 +12,7 @@ The top-level model presents a scenario in which
 
 ### 2.2.2To-be Sub-process Receiving orders
 
-This process allows us to synchronise orders from the online store system and automatically placing them into the software (ERP/CRM etc.). If required, orders can be pulled on a timed or scheduled basis e.g. every 15 minutes:` 
+The first process is the Receive order process which starts with a catch message in the order handling department after receiving a message notification “Receive Order”. The user task, <Enter order details> is started, and this includes information provided by the customers. The system will check order integrity based on predefined business rules in the decision model. If the order integrity is bad, the process will end and a message task <send bad order response> is created, then a message is sent to close this part of the process. If the order integrity is good, the order details are automatically added into the system as demonstrated by the service task “GET order details into the system”. Subsequently, another service task “GET order details for fulfilment” starts. This part of the process ends with a throw-event by sending a message “send order status “ready for sending and ID.” 
 
 ![Receive Orders](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/ReceiveOrders.png?raw=true)
 
@@ -61,7 +61,7 @@ Image ----
 
 Under this process, the following tasks are done automatically:` 
 <ul>
-<li>Package data, such as weight, size and destination, is entered into the shipping provider's system</li>
+<li>Package data, such as weight, size and destination, is entered into the shipping provider's sy,stem</li>
 <li>Shipping labels and delivery notes are automatically printed</li>
 <li>Shipping confirmation notification sent to the customer</li>
 <li>Business software updated with tracking numbers</li>
