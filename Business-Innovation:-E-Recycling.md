@@ -10,6 +10,10 @@ The e-recycling process begins with the e-recycling request is received whereby 
 
 ![eRecycling process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/ERecycling_fin.png?raw=true)
 
+Database eRecycling
+
+![eRecycling database](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/Erecycling%20database%20.png?raw=true)
+
 The condition of the product will be determined. The next process is determined to return option which is an automated task to provide further information that will influence the decision whether the product must be picked up.  
  
 If the product can be picked up (eligibility is approved), the schedule for possible pick up days are displayed. This is an automated process which is efficient enough to allocate dates according to how busy the calendar. A notification is sent to the recycling department and available personnel confirm the appointment. The next step is to pick up the product from the customer and dropping it off at the store, these are both manual tasks. Finally, the personnel that collected the products confirms receipt of items in the company. This is a user task.  
