@@ -19,6 +19,9 @@ If the product is not eligible for pick-up, the next drop off station option is 
 ![Business rule e-recycling](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/eRecycling%20Business%20Rule.png?raw=true)
 
 
+In order to determine whether a user is eligible for the pickup option we offer as part of the eRecycling program we need a business rule task. This task is connected to our DMN which functions on the entered post code as input and gives a text output of “ok” or “notok” in regards to the pickup eligibility which is performed with our logistics partner (e.g. Post). 
+
+
 ![DMN Postcode checker](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/Postcode_Checker.png?raw=true)
 
 If the product can be dropped up and the drop off stations are willing to take up the products, instructions are sent to the drop of station automatically. A manual task is conducted when the products are dropped off to the collecting station. A voucher is generated to reward customers that return products as a reward and empowerment. 
