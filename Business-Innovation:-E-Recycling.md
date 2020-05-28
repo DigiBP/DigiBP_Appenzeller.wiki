@@ -4,7 +4,7 @@ Recycling has become a vital aspect in the electronics market due to the drastic
 
 The main objective of developing the e-recycling process is, on one hand, to provide customers (and non-customers) with a simple means to recycling defect electronics and on the other hand, to create anew business opportunity for the VJR Solutions by commercialising the defect electronics as raw materials for recycling companies that upcycle and recycle electronics. Products that can be repaired by our service team will be repaired and sold as refurbished products. This will be a separate process.  
 
-## innovating the e-recycling process
+## Innovating the e-recycling process
 
 The e-recycling process begins with the e-recycling request is received whereby the customer will have provided all information about the product they are returning. The provided information will be evaluated bases on the predefined conditions saved in the databank to determine the condition such as level of damage, requires dismantling or can be repaired, age of the product, size of the submitted product and the postal code.
 
