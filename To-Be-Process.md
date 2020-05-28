@@ -18,60 +18,37 @@ This process allows us to synchronise orders from the online store system and au
 
 
 Check integrity - calls the data bank 
+![Check Order Integrity](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/OrderIntegritydemo.png?raw=true)
 
-![Check Integrity](https://lh3.googleusercontent.com/ZIlLxN6fqHY0azi8up7r8f8HjMCFPGPRe_-SvJ1s35pfZ9LC4777N347uRRi0YSi69TMOVfrOJHTHW7kLbtg9VJTMqErFD69HDqz_KDTZVNwxNaCZ-aQZQv9AxM81KBIe45iom32EJnpyOTha96sVJWhWUaEFwVUkn8kdcmGUvGTjXRXH2-R7Gvjdo-arisnGtcNLJziqMa4QKvtCHtsPb6ByKx8Lrg4BHm8wneQoQKodhbd3dHTZFysAR8qUrOnIh0Yi5mFVGfyV1TLdlrnVQryK1UDnS4Gd7_yTKIvru_tQUmtt4pCvDxn91E4RoPIsZhgmeBKLp-Uszh49Kj7hNWvixN8rn5npp40sdoVNiKrwd5RaDE-zznHQmwIG56VkmR64fxBxbQth_mfRvfljN77SlINsbc1fVXa2VzekGqJ5pmA60vTD74rx7QBaT3__jJvTEqD6474xqxVrKQEgGODoDZtQE_7EJmwK7mOSDY6PH4_OSRJE68ErpULpUC205ozmwIKNIFnjndvSW_7VSzKuoqawV-vg9bsU5GtDShH2RjjZJN9rXc0XZFy76MbHzw9oDK7r8Q11yxY9lrQ2q0crbLg-paMV0DezlPjELtf-rZnXkaMYGKzaDGMEeYNta6-4cRLv2NAGlk4jFvh4zYVUjUdElt-6siyrGtkeR5qsPqCv8ncO6PdSkJhvQ=w3324-h904-no?authuser=0) 
+To make sure that the order contains all the information VRJ needs to process it a business rule task checks the order integrity against the criteria displayed in the Order Integrity DMN. If everything is correct it goes on to enter the order information into the system, should the information be missing the user gets an error message with an explanation of what is missing for the order to be successful.
 
-<ul>
-<li>Order is received into the system. This includes the customer information, payment details and transaction IDs which are all entered automatically into the software. The customer will receive an automatically generated order confirmation upon sending their order.
-<li>Order is forwarded to the warehouse for further processing. An automatic order processed notification is generated and sent to the customer.</li>
-</ul>
 
-Image...
+DMN for checking order integrity
 
-<ul>
-<li>Sales order received from the online system including customer information, description and ID of product ordered, payment details and transaction ID. </li>
-<li>Sales order data is automatically checked for a correlation with the business rules e.g. full address, invalid characters etc.</li>
-<li>Order and customer details are then automatically placed into the software</li>
-<li> An email is then automatically sent to the customer confirming their order placement</li>
-<li> If relevant information is missing the customer may need to be contacted to resolve the issue</li>
-<li>If the issue can’t be resolved an order cancellation notification is issued</li>
-<li>Any customer contact details obtained are automatically entered into the database for re-marketing purposes</li>
-<li>Order is then passed to the warehouse for processing</li>
-</ul>
+![DMN Order Integrity](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/OrderIntegrity.png?raw=true)
 
-Within this process, some other elements are included to make the process smooth. These include:
-<ul>
-<li>Automating payment reconciliation processes</li>
-<li>Automate sales report creation and distribution via email</li>
-<li>Integrate email marketing software for re-marketing to the customer</li>
-<li>Synchronization of orders taken by telephone/offline methods to your eCommerce system</li>
-</ul>
 
-### 2.2.3 To-be Sub-process Processing Orders in the Warehouse
+### 2.2.3 To-be Sub-process Processing Orders in the Fulfilment department
 
 `Using smart POS systems, we will integrate the existing warehouse system to process orders for the online store. This will allow us to have a greater overview of the stock so that we can fulfil customer orders. Under this subprocess, an order integrity process is conducted, and the sales order is automatically passed on to the warehouse for processing.`
 
 ![Fulfilment Process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/Fulfilment_Process.png?raw=true)
 
 
+explanation
 
-In the process: 
-<li>The warehouse receives a notification of an order to be processed</li>
-<li>Order is automatically checked against pick list criteria, e.g. stock availability, item location in warehouse etc.</li>
-<li>The picklist is automatically created and printed</li>
-<li>Depending on your business rules, if multiple items are included in the sales order, and not all products
-are in stock, orders can be part shipped as they become available. In this instance, a notification will be automatically sent to the customer</li>
-<li>If products are in stock and available, the order is picked and packed• Order is now ready for the shipping process.</li>
-</ul>
 
-To make this subprocess efficient, we have added intelligent systems to automate the 
-<ul>
-<li>stock level with enabled notifications</li>
-<li>creation and distribution of purchase order requisitions when an order depletes stock levels below agreed thresholds,creation and distribution of stock reports</li>
-<li>Stock receipt notifications (email/SMS)</li>
-<li>Inventory re-order point notifications (email/SMS)</li>
-<li>Low stock notifications (email/SMS)</li>
-</ul>
+Check picking list 
+
+
+![Picking List](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/CheckPickingList.png?raw=true)
+
+
+DMN Picking criteria 
+
+
+![Picking criteria](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/PickingCriteria.png?raw=true)
+
 
 
 ### 2.2.4 To-be Sub-process Shipping Products
