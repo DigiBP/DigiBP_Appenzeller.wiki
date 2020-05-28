@@ -43,6 +43,8 @@ Check picking list
 
 ![Picking List](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/CheckPickingList.png?raw=true)
 
+Once the order information has been forwarded to the fulfilment department a picking list must be created so the correct items can be located, picked & packed ready for shipment. The criteria needed for this list is displayed in the DMN below. 
+
 
 DMN Picking criteria 
 
