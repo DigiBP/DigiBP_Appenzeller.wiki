@@ -10,15 +10,15 @@ The e-recycling process begins with the e-recycling request is received whereby 
 
 ![eRecycling process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/ERecycling_fin.png?raw=true)
 
-Database eRecycling
+Database e-Recycling
 
 ![eRecycling database](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/Erecycling%20database%20.png?raw=true)
 
-The condition of the product will be determined. The next process is determined to return option which is an automated task to provide further information that will influence the decision whether the product must be picked up.  
+The condition of the product will be determined. The next process is determined to return option, which is an automated task, to provide further information that will influence the decision whether the product must be picked up.  
  
 If the product can be picked up (eligibility is approved), the schedule for possible pick up days are displayed. This is an automated process which is efficient enough to allocate dates according to how busy the calendar. A notification is sent to the recycling department and available personnel confirm the appointment. The next step is to pick up the product from the customer and dropping it off at the store, these are both manual tasks. Finally, the personnel that collected the products confirms receipt of items in the company. This is a user task.  
 If the product is not eligible for pick-up, the next drop off station option is suggested automatically, if the drop off stations agree to take the product. If not, the process will end and a failure message is sent to the customer. 
- 
+
 
 ![Business rule e-recycling](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/eRecycling%20Business%20Rule.png?raw=true)
 
@@ -33,5 +33,7 @@ If the product can be dropped up and the drop off stations are willing to take u
 The received items will be scanned automatically under the service task <scan received item> and then entered into the e-Recycling data warehouse. It is important to note that we are using only one data bank throughout this process and it contains the following information as illustrated below.
 
 ![e-Recycling data bank](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/Erecycling%20database%20.png?raw=true)
+
+After confirming the receipt of goods, a voucher is generated automatically, shown by the service task GET Voucher which is stored in the data bank. The next activity is GET voucher is also an automated task which based on the items that were scanned (returned) to the company. The size of the voucher will depend on the type of product returned, this is to ensure that customers (and non-customers) receive a reward that is suitable for the type of product. This should empower them to adopt a recycling habit to contribute to a better environment. 
 
 A voucher is generated to reward customers that return products as a reward and empowerment. 
