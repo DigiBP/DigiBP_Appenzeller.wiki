@@ -11,35 +11,36 @@ The top-level process demonstrates how different departments are related. It beg
 
 ### 2.2.2To-be Sub-process Receiving orders
 
-The first process is the Receive order process which starts with a catch message in the order handling department after receiving a message notification “Receive Order”. The user task, <Enter order details> is started, and this includes information provided by the customers. The system will check order integrity based on predefined business rules in the decision model. If the order integrity is bad, the process will end and a message task <send bad order response> is created, then a message is sent to close this part of the process. If the order integrity is good, the order details are automatically added into the system as demonstrated by the service task “GET order details into the system”. Subsequently, another service task “GET order details for fulfilment” starts. This part of the process ends with a throw-event by sending a message “send order status “ready for sending and ID.” 
+The first process is the Receive order process which starts with a catch message in the order handling department after receiving a message notification “Receive Order”. The user task, <Enter order details> is started in which an employee will input the order information into the system. The information includes information provided by the customers as well as transaction IDs and payment details.
 
 ![Receive Orders](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/ReceiveOrders.png?raw=true)
 
 
-Check integrity - calls the data bank 
+The system will check order integrity based on predefined business rules in the decision model. Check integrity - calls the data bank as demonstrated below.
+
 ![Check Order Integrity](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/OrderIntegritydemo.png?raw=true)
-
-To make sure that the order contains all the information VRJ needs to process it a business rule task checks the order integrity against the criteria displayed in the Order Integrity DMN. If everything is correct it goes on to enter the order information into the system, should the information be missing the user gets an error message with an explanation of what is missing for the order to be successful.
-
 
 DMN for checking order integrity
 
+To make sure that the order contains all the information VRJ needs to process it a business rule task checks the order integrity against the criteria displayed in the Order Integrity DMN. 
+
 ![DMN Order Integrity](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/OrderIntegrity.png?raw=true)
+
+The gateway allows the system to assess whether the order integrity is met or not to determine the next decision. If the order integrity is bad, that is, there is missing information, the process will end and a message task <send bad order response> is created and the customer will receive an error message and the process. 
+
+If the order integrity is good, the order details are automatically added into the system as demonstrated by the service task “GET order details into the system”. Subsequently, another service task “GET order details for fulfilment” starts. This part of the process ends with a throwing event by sending a message “send order status “ready for sending and ID.”
 
 
 ### 2.2.3 To-be Sub-process Processing Orders in the Fulfilment department
 
-`Using smart POS systems, we will integrate the existing warehouse system to process orders for the online store. This will allow us to have a greater overview of the stock so that we can fulfil customer orders. Under this subprocess, an order integrity process is conducted, and the sales order is automatically passed on to the warehouse for processing.`
+
 
 ![Fulfilment Process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/Fulfilment_Process.png?raw=true)
 
 
-explanation
 
 
 Check picking list 
-
-
 ![Picking List](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/CheckPickingList.png?raw=true)
 
 Once the order information has been forwarded to the fulfilment department a picking list must be created so the correct items can be located, picked & packed ready for shipment. The criteria needed for this list is displayed in the DMN below. 
