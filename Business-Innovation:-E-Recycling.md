@@ -35,5 +35,3 @@ The received items will be scanned automatically under the service task <scan re
 ![e-Recycling data bank](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/Erecycling%20database%20.png?raw=true)
 
 After confirming the receipt of goods, a voucher is generated automatically, shown by the service task GET Voucher which is stored in the data bank. The next activity is GET voucher is also an automated task which based on the items that were scanned (returned) to the company. The size of the voucher will depend on the type of product returned, this is to ensure that customers (and non-customers) receive a reward that is suitable for the type of product. This should empower them to adopt a recycling habit to contribute to a better environment. 
-
-A voucher is generated to reward customers that return products as a reward and empowerment. 
