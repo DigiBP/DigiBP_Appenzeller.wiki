@@ -28,4 +28,10 @@ In order to determine whether a user is eligible for the pickup option we offer 
 
 ![DMN Postcode checker](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/Postcode_Checker.png?raw=true)
 
-If the product can be dropped up and the drop off stations are willing to take up the products, instructions are sent to the drop of station automatically. A manual task is conducted when the products are dropped off to the collecting station. A voucher is generated to reward customers that return products as a reward and empowerment. 
+If the product can be dropped up and the drop off stations are willing to take up the products, instructions are sent to the drop of station automatically. A manual task is conducted when the products are dropped off to the collecting station. 
+
+The received items will be scanned automatically under the service task <scan received item> and then entered into the e-Recycling data warehouse. It is important to note that we are using only one data bank throughout this process and it contains the following information as illustrated below.
+
+![e-Recycling data bank](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/Erecycling%20database%20.png?raw=true)
+
+A voucher is generated to reward customers that return products as a reward and empowerment. 
