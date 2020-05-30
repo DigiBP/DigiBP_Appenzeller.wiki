@@ -1,14 +1,13 @@
 ## To-Be process
 
-Based on the scenarios from the pilot online store, VRJ Solutions has decided to optimise the processes and to digitalise previously manual processes. In the To-be process, all processes will be automated right from receiving orders, processing orders and shipping. The ability to automate processes will also allow us to capture and track information relevant to optimising the process. Various platforms and APIs will also be integrated into departments such as the warehouse, ERP system, CRM systems, and other key partners such as the logistics providers. From a broader perspective, there are three main processes, order, processing orders and shipping with each process having several sub-processes.
+Based on the scenarios from the pilot online store, VRJ Solutions has decided to optimise the processes and to digitalise previously manual processes. In the To-be process, all processes will be automated right from receiving orders, processing orders and shipping. The ability to automate processes will also allow us to capture and track information relevant to optimising the process. Various platforms and APIs will also be integrated into departments 
 
 ![To-Be overall process](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/BPM_Overall%20Process.png?raw=true)
 
-The top-level model presents a scenario in which 
-<ul>
-<li>Order is received into the system. This will include the customer information, payment details and transaction IDs which are all entered automatically into the software. The customer will receive an automatically generated order confirmation upon sending their order.</li>
-<li>Order is forwarded to the warehouse for further processing. An automatic order processed notification is generated and sent to the customer.</li>
-</ul>
+ 
+The top-level process demonstrates how different departments are related. It begins with when a customer makes a purchase through the VRJ solutions eCommerce platform and the Order is received into the system. The order is forwarded to the order handling department where it is processed and further forwarded to the Order Sending department for further processing and to be prepared for shipping. VRJ Solutions also presents customers with the opportunity to recycle their defect or unwanted electronic products efficiently. That is why we have designed a seamless e-recycling process that uses Artificial intelligence to recognize images presented by customers. Each process phase will be described in the next chapters. 
+
+
 
 ### 2.2.2To-be Sub-process Receiving orders
 
