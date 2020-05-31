@@ -10,10 +10,12 @@ The top-level of the As-Is model gives an overview of the overall business proce
 
 
 ## 1.3.3 As-Is Subprocess Receive Orders
+Processes at VRJ solutions begin with the task <Receive Orders>.
 
 ![As-Is Process Receive Order](https://github.com/DigiBP/DigiBP_Appenzeller/blob/master/src/main/resources/ASIS_Subprocess_ReceiveOrders.png?raw=true)
 
-When an order is received in the online store, the order details need to be extracted from the eCommerce system and added into the business software. The individual steps for this process are the following, also mapped in the figure below.
+When an order is received in the eCommerce store, the order details need to be extracted from the eCommerce system and added into the business software. The individual steps for this process are the following, also mapped in the figure below.
+
 
 <ol>
 <li>Order details are manually extracted from the eCommerce system. The data includes customer information, product ID & description, payment details and transaction ID.</li>
