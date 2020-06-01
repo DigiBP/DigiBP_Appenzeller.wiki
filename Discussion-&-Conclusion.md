@@ -1,0 +1,4 @@
+Through this project, we have been able to demonstrate how a manually dominated business process can be digitalised. The ability to achieve this milestone has allowed VRJ solutions to save a significant amount of time and costs reducing errors and at the same time be efficient. Different tools have been used such as Camunda for modelling, Heroku for deploying the processes, Integromat to ensure that the APIs are working, Google sheets to create data banks and the AI data bank was trained using IMB.
+
+Some of the processes that were handled by the company, for instance, the shipping process is now being outsourced, therefore we shall only prepare the goods and let the sipping company proceed with the process until they deliver them to the customers. We will have a good communication platform to ensure that all our partners involved in the process are updated automatically when changes occur in the system. 
+ 
