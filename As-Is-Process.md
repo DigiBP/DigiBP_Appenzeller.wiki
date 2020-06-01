@@ -1,6 +1,6 @@
-# As-Is Process Description
+# 1. As-Is Process Description
 
-## 1.3.2 As-Is Top-Level Process
+## As-Is Top-Level Process
 
 The top-level of the As-Is model gives an overview of the overall business process. At the top-level, there are three main processes; receive order, process order in warehouse and ship order. Each process has a subprocess that will be outlined in this chapter.
 
